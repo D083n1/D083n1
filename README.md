@@ -1,16 +1,35 @@
-## Hi there 👋
+### `~ $ whoami`
 
-<!--
-**D083n1/D083n1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+domenico — open-source maintainer
+```
 
-Here are some ideas to get you started:
+### `~ $ ls projects --sort=stars`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<thead><tr><th align="left">Project</th><th align="left">About</th><th align="right">★</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/D083n1/soc-honeypot-lab">soc-honeypot-lab</a></td><td align="left">Cowrie SSH honeypot + Wazuh SIEM home lab SOC style threat analysis, detection engineering, and MITRE ATT&amp;CK mapped incident reporting on live attack telemetry</td><td align="right">0</td></tr>
+</tbody>
+</table>
+
+### `~ $ ls -t projects | head -5`
+
+```text
+2026-08-18  soc-honeypot-lab
+```
+
+### `~ $ stats`
+
+```text
+repositories   1
+stars          0
+followers      1
+contributions  18 (last 12 months)
+```
+
+### `~ $ contact`
+
+<a href="https://github.com/d083n1">GitHub</a>
+
+<sub>Plain Terminal · every line is real data · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
