@@ -47,6 +47,8 @@ tools:
   siem: [Splunk, IBM QRadar, Wazuh]
   systems: [Linux, Windows, Docker]
 
+languages: [Python, C, Java, SQL, HTML/CSS, JavaScript, PHP]
+
 practice: [TryHackMe, HTB]
 ```
 
@@ -96,17 +98,20 @@ practice: [TryHackMe, HTB]
     <td align="center"><img src="https://skillicons.dev/icons?i=py,c,java,mysql,html,css,js,php&theme=dark&perline=4"/></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,docker,bash,git&theme=dark&perline=3"/></td>
   </tr>
+  <tr>
+    <th align="center" colspan="2">SIEM</th>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <br/>
+      <img src="https://img.shields.io/badge/Splunk-0B1F3A?style=for-the-badge&logo=splunk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/IBM_QRadar-0B1F3A?style=for-the-badge&logo=ibm&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Wazuh-0B1F3A?style=for-the-badge&logo=wazuh&logoColor=white"/>
+      <br/><br/>
+    </td>
+  </tr>
 </table>
 
 <br/>
-
-<b>SIEM</b>
-<br/><br/>
-<img src="https://img.shields.io/badge/Splunk-0B1F3A?style=for-the-badge&logo=splunk&logoColor=white"/>
-<img src="https://img.shields.io/badge/IBM_QRadar-0B1F3A?style=for-the-badge&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wazuh-0B1F3A?style=for-the-badge&logo=wazuh&logoColor=white"/>
-
-<br/><br/>
-
 
 </div>
