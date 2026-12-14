@@ -19,7 +19,7 @@
         ╚═╝      ╚═╝ ╚══════╝ ╚═╝  ╚═════╝  ╚═════╝  ╚══════╝ ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&height=40&lines=Cybersecurity+%C2%B7+Blue+Team;SOC+Analyst+in+training" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&height=40&lines=Cybersecurity+%C2%B7+Blue+Team;SOC+Analyst" alt="Typing SVG"/>
 
 </td>
 </tr>
