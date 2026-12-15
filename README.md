@@ -23,14 +23,6 @@
 
 </td>
 </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&text=whoami&fontSize=30&fontColor=2F81F7&height=60&animation=fadeIn" />
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:2F81F7,100:0B1F3A&height=3" width="60%"/>
-<br/><br/>
-
-<table>
 <tr>
 <td width="650">
 
@@ -58,7 +50,7 @@ practice: [TryHackMe, HTB]
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&text=Project&fontSize=30&fontColor=2F81F7&height=60&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&text=~Project&fontSize=30&fontColor=2F81F7&height=60&animation=fadeIn" />
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:2F81F7,100:0B1F3A&height=3" width="60%"/>
 <br/><br/>
@@ -67,7 +59,7 @@ practice: [TryHackMe, HTB]
   <tr>
     <td align="center" width="650">
       <br/>
-      <a href="https://github.com/D083n1/soc-honeypot-lab"><b>ꙮ SOC Honeypot Lab ꙮ</b></a>
+      <a href="https://github.com/D083n1/soc-honeypot-lab"><b>SOC Honeypot Lab</b></a>
       <br/><br/>
       A self-built Cowrie honeypot on Oracle Cloud sends <b>real attack logs</b> to a local Wazuh SIEM through a Tailscale tunnel.<br/>
       I review the attacks it collects, map them to <b>MITRE ATT&CK</b> and check the IOCs with OSINT tools.
@@ -84,7 +76,7 @@ practice: [TryHackMe, HTB]
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&text=Tools&fontSize=30&fontColor=2F81F7&height=60&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&text=~Tools&fontSize=30&fontColor=2F81F7&height=60&animation=fadeIn" />
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:2F81F7,100:0B1F3A&height=3" width="60%"/>
 <br/><br/>
