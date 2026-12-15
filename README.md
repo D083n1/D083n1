@@ -59,7 +59,7 @@ practice: [TryHackMe, HTB]
   <tr>
     <td align="center" width="650">
       <br/>
-      <a href="https://github.com/D083n1/soc-honeypot-lab"><b>SOC Honeypot Lab</b></a>
+      <a href="https://github.com/D083n1/soc-honeypot-lab"><b>[ SOC Honeypot Lab ]</b></a>
       <br/><br/>
       A self-built Cowrie honeypot on Oracle Cloud sends <b>real attack logs</b> to a local Wazuh SIEM through a Tailscale tunnel.<br/>
       I review the attacks it collects, map them to <b>MITRE ATT&CK</b> and check the IOCs with OSINT tools.
@@ -68,7 +68,7 @@ practice: [TryHackMe, HTB]
       <img src="https://img.shields.io/badge/Wazuh-1F4E79?style=flat-square&logo=wazuh&logoColor=white"/>
       <img src="https://img.shields.io/badge/MITRE_ATT%26CK-1F4E79?style=flat-square"/>
       <br/><br/>
-      <a href="https://github.com/D083n1/soc-honeypot-lab/blob/main/incident-reports/2026-07-lab-findings.md"><b>Read the incident report</b></a>
+      <a href="https://github.com/D083n1/soc-honeypot-lab/tree/main/incident-reports"><code>$ ls incident-reports/</code></a>
       <br/><br/>
     </td>
   </tr>
