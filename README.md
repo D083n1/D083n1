@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:2F81F7,100:0B1F3A&height=90&section=header&animation=twinkling" width="100%"/>
+
 <table>
 <tr>
 <td width="650" align="center">
@@ -19,7 +21,7 @@
         ╚═╝      ╚═╝ ╚══════╝ ╚═╝  ╚═════╝  ╚═════╝  ╚══════╝ ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&height=40&lines=Cybersecurity+%C2%B7+Blue+Team;SOC+Analyst" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&height=40&lines=Junior+SOC+Analyst+%C2%B7+Blue+Team;Incident+Response" alt="Typing SVG"/>
 
 </td>
 </tr>
@@ -86,8 +88,8 @@ languages: [C, Java, SQL, HTML/CSS, JavaScript, PHP]
     <th align="center" width="325">Systems and tools</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=py,c,java,mysql,html,css,js,php&theme=dark&perline=4"/></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,docker,bash,git&theme=dark&perline=3"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c,java,mysql,html,css,js,php&theme=dark&perline=7"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,bash&theme=dark&perline=4"/></td>
   </tr>
   <tr>
     <th align="center" colspan="2">SIEM</th>
@@ -104,5 +106,7 @@ languages: [C, Java, SQL, HTML/CSS, JavaScript, PHP]
 </table>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:2F81F7,100:0B1F3A&height=90&section=footer&animation=twinkling" width="100%"/>
 
 </div>
