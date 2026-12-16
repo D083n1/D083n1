@@ -33,15 +33,14 @@ name: Domenico Pisicoli
 role: Computer Science student
 focus: [cybersecurity, blue team, SOC]
 
-skills: [alert triage, log analysis, incident documentation, MITRE ATT&CK]
+skills: [alert triage, log analysis, incident documentation]
 
 tools:
   siem: [Splunk, IBM QRadar, Wazuh]
-  systems: [Linux, Windows, Docker]
+  systems: [Linux, Windows, MacOS]
 
-languages: [Python, C, Java, SQL, HTML/CSS, JavaScript, PHP]
+languages: [C, Java, SQL, HTML/CSS, JavaScript, PHP]
 
-practice: [TryHackMe, HTB]
 ```
 
 </td>
